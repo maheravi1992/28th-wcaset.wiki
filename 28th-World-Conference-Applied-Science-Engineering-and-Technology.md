@@ -1,0 +1,4 @@
+[WCASET Indonesia conference 2020](https://wcaset.com/indonesia) will explore the new horizon of innovations from distinguished researchers, scientists and eminent authors in academia and industry working for the advancements in Applied Science, Engineering and Technology from all over the world. 28th WCASET aims to bring together Academicians, Scientists, Research scholars, and Students, to share and disseminate information on knowledge and scientific research works related to multidisciplinary topics and confers the practical challenges encountered and the solutions adopted. The conference will create a path to establish a research relation for the authors and listeners with opportunities for collaboration and networking among the universities and institutions for promoting research and developing technologies.
+
+Theme Of The Conference
+Technological Developments & Modern trends in Applied Science and Advanced Engineering
